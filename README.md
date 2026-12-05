@@ -83,6 +83,19 @@ Flatwhite is the opposite trade:
 - Follows Reduce motion, Reduce transparency and Increase contrast. Missing entities hide their card; missing photos fall back to icons.
 - **Works with no setup**: rooms, lights, speakers and appliances come from your Home Assistant areas and integrations.
 
+## Language
+
+The interface follows the browser language when it is French (`fr`); otherwise it stays in English.
+A manual override is available from the browser developer console:
+
+```js
+window.flatwhiteSetLanguage('fr')   // French
+window.flatwhiteSetLanguage('en')   // English
+window.flatwhiteSetLanguage('auto') // Follow the browser language
+```
+
+The current translation pass covers shared labels, common controls and status messages. Some card-specific text and integration-provided names may still appear in English.
+
 ## Install
 
 ### With HACS (recommended)
